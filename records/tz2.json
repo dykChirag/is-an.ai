@@ -7,10 +7,6 @@
    "record": [
       {
          "type": "TXT",
-         "value": "edgeonereclaim.tz2"
-      },
-      {
-         "type": "TXT",
          "value": "reclaim-d3esi6rpopjv84mjqmdryl5g73w485nk"
       }
    ]
