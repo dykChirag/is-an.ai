@@ -458,7 +458,7 @@ async function processChanges(): Promise<void> {
     processedSubdomains.add(subdomain);
   }
 
-  // 3. Merge vendor subdomain files (_{vendor}.{X}.json -> _{vendor}.is-an.ai RRSet)
+  // 3. Merge apex-verified vendor files (_vercel.{X}.json -> _vercel.is-an.ai RRSet)
   await mergeVendorEntries(patchPayload);
 
   // 4. Filter and send
@@ -578,6 +578,16 @@ async function executePdnsPatch(
 const VENDOR_PATTERN = /^_([a-z0-9]+)\..+$/;
 
 /**
+ * 서브도메인을 검증할 때도 등록 도메인(is-an.ai) apex 의 _{vendor} 를 조회하는 벤더만 병합한다.
+ * Vercel 이 그렇다: getcrag.is-an.ai 검증 TXT 를 _vercel.is-an.ai 에서 찾는다.
+ *
+ * _dmarc, _discord 같은 나머지는 이름 그대로(_dmarc.getcrag.is-an.ai) 조회되므로
+ * 병합하면 안 된다. 예전엔 모든 _{vendor} 를 병합해서 사용자 DMARC 가
+ * _dmarc.is-an.ai 로 올라가 존 전체 DMARC 를 깨뜨렸다(#69).
+ */
+const APEX_MERGED_VENDORS = new Set(["vercel"]);
+
+/**
  * _{vendor}.{X}.json 파일들을 공유 RRSet _{vendor}.is-an.ai 하나로 합친다.
  *
  * 중요: 병합 대상은 "이번 푸시에 포함된 파일"이 아니라 "디스크에 있는 형제 파일 전체"다.
@@ -628,7 +638,7 @@ async function mergeVendorEntries(payload: PdnsApiPatchRRSet[]): Promise<void> {
     if (!withoutZone) continue;
 
     const vendorMatch = withoutZone.match(VENDOR_PATTERN);
-    if (!vendorMatch) continue;
+    if (!vendorMatch || !APEX_MERGED_VENDORS.has(vendorMatch[1])) continue;
 
     indicesToRemove.push(i);
     touchedVendors.add(vendorMatch[1]);

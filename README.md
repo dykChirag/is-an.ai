@@ -86,6 +86,9 @@ For domain verification (Vercel, Discord, etc.), use the `_{vendor}.{subdomain}`
 
 Vendor subdomains only support TXT records and require ownership of the base subdomain.
 
+Records are published at the name in the file: `_dmarc.my-project.json` becomes `_dmarc.my-project.is-an.ai`.
+The one exception is `_vercel`, because Vercel checks `_vercel.is-an.ai` even when verifying a subdomain: every `_vercel.{subdomain}.json` is merged into that shared TXT record set.
+
 DKIM TXT records can be submitted through a PR as `records/{selector}._domainkey.{subdomain}.json`.
 The parent subdomain must already be registered, and its `owner.email` must match the DKIM record's `owner.email`.
 

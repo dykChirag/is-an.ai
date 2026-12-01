@@ -442,9 +442,11 @@ async function loadAllRepositoryRecords(): Promise<
         );
       }
 
-      // _{vendor}.{X} files are mapped to "_{vendor}" subdomain
-      // e.g., _vercel.myapp -> _vercel, _discord.myapp -> _discord
-      const vendorMatch = subdomain.match(/^(_[a-z0-9]+)\..+$/);
+      // _vercel.{X} files are merged into the apex "_vercel" RRSet, because
+      // Vercel looks up _vercel.is-an.ai even when verifying a subdomain.
+      // Every other vendor name (_dmarc.{X}, _discord.{X}) is published as-is;
+      // merging those put user DMARC records on _dmarc.is-an.ai (#69).
+      const vendorMatch = subdomain.match(/^(_vercel)\..+$/);
       const effectiveSubdomain = vendorMatch ? vendorMatch[1] : subdomain;
 
       try {
@@ -498,7 +500,7 @@ async function loadAllRepositoryRecords(): Promise<
             );
           }
         }
-        // Append to existing entries (multiple _{vendor}.* files merge into "_{vendor}")
+        // Append to existing entries (multiple _vercel.* files merge into "_vercel")
         const existing = recordMap.get(effectiveSubdomain) || [];
         recordMap.set(
           effectiveSubdomain,
