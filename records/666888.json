@@ -6,8 +6,8 @@
    },
    "record": [
       {
-         "type": "A",
-         "value": "146.235.226.212"
+         "type": "CNAME",
+         "value": "666888.is-an.ai"
       }
    ]
 }
