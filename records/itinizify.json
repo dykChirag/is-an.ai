@@ -1,0 +1,13 @@
+{
+   "description": "An independent AI service designed for more natural and flexible interactions.",
+   "owner": {
+      "github_username": "rEBzN4HsMBKesBS2F9e3P",
+      "email": "critical._.dummy@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "itinizify.pages.dev"
+      }
+   ]
+}
