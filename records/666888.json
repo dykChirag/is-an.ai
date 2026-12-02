@@ -1,0 +1,17 @@
+{
+   "description": "",
+   "owner": {
+      "github_username": "H-fYVhREAXRZ3WtDOaLtA",
+      "email": "zdl6886@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "arya.ns.cloudflare.com"
+      },
+      {
+         "type": "CNAME",
+         "value": "greg.ns.cloudflare.com"
+      }
+   ]
+}
