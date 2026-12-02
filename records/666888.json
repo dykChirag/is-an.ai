@@ -7,7 +7,11 @@
    "record": [
       {
          "type": "CNAME",
-         "value": "666888.is-an.ai"
+         "value": "arya.ns.cloudflare.com"
+      },
+      {
+         "type": "CNAME",
+         "value": "greg.ns.cloudflare.com"
       }
    ]
 }
