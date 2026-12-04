@@ -1,0 +1,13 @@
+{
+   "description": "Affer AI — Open-weight coding models and Affer CLI",
+   "owner": {
+      "github_username": "OaU6PNZpqkIZjVfAjlXk1",
+      "email": "affer@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "affer-ai.pages.dev"
+      }
+   ]
+}
