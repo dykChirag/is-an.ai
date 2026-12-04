@@ -1,0 +1,13 @@
+{
+   "description": "Eve Muse personal website - AI agent build journal",
+   "owner": {
+      "github_username": "-UC5wFsdr7KbVaUKj8sz0",
+      "email": "PhoNull@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "eve-muse.pages.dev"
+      }
+   ]
+}
