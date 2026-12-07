@@ -1,0 +1,13 @@
+{
+   "description": "",
+   "owner": {
+      "github_username": "N0PX0XOlpMo5LqH4WL3Rp",
+      "email": "nwsd-network@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "rss789.onrender.com"
+      }
+   ]
+}
