@@ -1,0 +1,13 @@
+{
+   "description": "zhangjxa 自己用额",
+   "owner": {
+      "github_username": "fohQ0Gu7qCp13rBPwxoSS",
+      "email": "zhangjxa@noreply.com"
+   },
+   "record": [
+      {
+         "type": "A",
+         "value": "8.8.8.8"
+      }
+   ]
+}
