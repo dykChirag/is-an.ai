@@ -8,10 +8,6 @@
       {
          "type": "CNAME",
          "value": "aee530fb77fe0671.vercel-dns-017.com"
-      },
-      {
-         "type": "TXT",
-         "value": "vc-domain-verify=bukchon-walk.is-an.ai,5ecc2a795b2770ad9547"
       }
    ]
 }
