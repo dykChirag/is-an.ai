@@ -1,0 +1,13 @@
+{
+   "description": "P-실무",
+   "owner": {
+      "github_username": "XsZ-FGmgeHOr8YMKvAr4f",
+      "email": "kspacen-lab@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "aee530fb77fe0671.vercel-dns-017.com"
+      }
+   ]
+}
