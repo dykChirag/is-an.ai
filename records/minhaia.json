@@ -1,0 +1,13 @@
+{
+   "description": "Minha IA - assistente pessoal publica",
+   "owner": {
+      "github_username": "PVBT5la4W0JYdGyTv_SpW",
+      "email": "ness-og@noreply.com"
+   },
+   "record": [
+      {
+         "type": "CNAME",
+         "value": "minha-ia-crackzin.vercel.app"
+      }
+   ]
+}
