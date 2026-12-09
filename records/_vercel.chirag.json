@@ -1,1 +1,13 @@
-
+{
+   "description": "Personal Portfolio Site",
+   "owner": {
+      "github_username": "dykChirag",
+      "email": "chiragpatil625@gmail.com"
+   },
+   "record": [
+      {
+         "type": "TXT",
+         "value": "vc-domain-verify=chirag.is-an.ai,a5748c90ec51cacdc1e1"
+      }
+   ]
+}
